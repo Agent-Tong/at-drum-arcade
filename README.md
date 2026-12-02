@@ -1,0 +1,141 @@
+# AT Drum Arcade
+
+By Agent Tong.
+
+A drum practice game for children. Notes fall down the screen. Your child hits them in time, on a drum kit, a microphone, the computer keyboard or the touch pads.
+
+Version 1.0. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
+
+## What is in it
+
+- 22 songs from graded drum exam books (Grade 1 to Grade 3), each cut into short stages. Every song plays with its video on screen.
+- A "Final stage" for each song: the whole exam part, played once.
+- Falling notes with stars, medals and a daily streak.
+- Advice after each play: one or two short tips on what to fix next.
+- Sound Check: tests the pads, the microphone or the drum kit before you play.
+- The delay check: estimates how late the sound and your hits arrive on your device, to help line up the scoring.
+- Loop: repeats one part again and again until it is easy.
+- Slow and fast speed.
+
+## The songs
+
+The game has 22 songs. 19 sit on grade shelves, Grade 1 to Grade 3 (Rockschool Drums 2024). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
+
+The songs follow graded exam books. The game uses the grade, the song name and the drum part as a practice aid.
+
+This game is not made by or linked to Trinity College London or RSL Awards. It does not replace the books. Buy the exam books for the full parts, the exact rules and the exam itself.
+
+The music plays from public YouTube videos, in YouTube's own player. No audio or video file is copied or downloaded. If a video is removed, private or blocked from playing on other sites, that song cannot start.
+
+How the charts were made:
+
+- The 19 shelf songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
+- Fallin', Headline Act and Feel Good Inc: each chart was read once. The timing was measured from the video's moving cursor. They have been played in family use since November 2026.
+
+Two readings of the same video can share the same mistake. A chart can be wrong. Where a bar is not sure, the game says so. Check the chart against your book.
+
+The notation videos are:
+
+| grade | book | song | artist | notation video (YouTube id) | bars that are not sure |
+|---|---|---|---|---|---|
+| 1 | Rockschool Drums 2024 | A Message to You Rudy | The Specials | SIYwZDzuM9Y | 26, 27 |
+| 1 | Rockschool Drums 2024 | Bad Habits | Ed Sheeran | qX1Uu29UBBo | none |
+| 1 | Rockschool Drums 2024 | Come As You Are | Nirvana | q54YiDcU8Uc | none |
+| 1 | Rockschool Drums 2024 | The Tracks of My Tears | Smokey Robinson & The Miracles | 0F_fhvfRJhQ | none |
+| 1 | Rockschool Drums 2024 | Wait a Minute! | WILLOW | BzYac0Qy_lg | none |
+| 1 | Rockschool Drums 2024 | Where Is My Mind? | Pixies | 0COPJq5qTW8 | 13 |
+| 2 | Rockschool Drums 2024 | Elevator Shoes | Rockschool original | AIAtklDHldc | none |
+| 2 | Rockschool Drums 2024 | Flowers | Miley Cyrus | GCWbwGOUbPM | none |
+| 2 | Rockschool Drums 2024 | Go Your Own Way | Fleetwood Mac | C4e0CgaNWVY | 42, 43 |
+| 2 | Rockschool Drums 2024 | Keep On Running | The Spencer Davis Group | aQTwauTxQdI | none |
+| 2 | Rockschool Drums 2024 | Kyoto | Phoebe Bridgers | 8TwZ6EkY_mA | 16 |
+| 2 | Rockschool Drums 2024 | Since U Been Gone | Kelly Clarkson | Rfy_ENGeKrw | none |
+| 3 | Rockschool Drums 2024 | Best of You | Foo Fighters | bvGHgxz_g7c | none |
+| 3 | Rockschool Drums 2024 | Bluish | Arlo Parks | m23PDn2RwQY | none |
+| 3 | Rockschool Drums 2024 | Camden Square | Rockschool Originals | snSlh-glokE | 20, 24, 48 |
+| 3 | Rockschool Drums 2024 | Good 4 U | Olivia Rodrigo | 18K5hJkP5hI | 16 |
+| 3 | Rockschool Drums 2024 | Heads Will Roll | Yeah Yeah Yeahs | 2ZmDVj-tRGA | 24 |
+| 3 | Rockschool Drums 2024 | Long Beach Skyline | Rockschool Originals | qzeN1zwdiSM | none |
+| 3 | Rockschool Drums 2024 | On Broadway | George Benson | 1EV-s8F-lGA | 13 |
+| 2 | Trinity Rock & Pop 2018 | Fallin' | Alicia Keys | 3w9Xj3f4As8 | see the song page |
+| 2 | Rockschool Drums 2024 | Headline Act | Rockschool original | 3CDRv5_VfoM | see the song page |
+| 2 | Rockschool Drums 2024 | Feel Good Inc | Gorillaz | rTJSirLdW6I | see the song page |
+
+To report a mistake, open an issue on this repository. Name the song, the bar and the video time.
+
+## Charts and rights
+
+- The game's code and our own texts are under Apache-2.0.
+- Each drum chart is our own transcription of a drum part from a published exam book, read from a public notation video.
+- The songs, the exam arrangements, the books and the videos belong to their rights holders. We have no licence from them. Apache-2.0 gives you no rights in their works.
+- If you hold rights in a song and want its chart taken out, open an issue on this repository titled "Rights: <song name>". The maintainers of this repository aim to publish a version without that chart within 14 days. We cannot recall copies that other people have already made.
+
+## How to start
+
+The game is one file: `index.html`. The YouTube player does not work when the file is opened from a folder. Put the file on a web address over HTTPS, for example GitHub Pages.
+
+The page must send a normal Referer header. Do not add a "no-referrer" policy: YouTube then refuses to play (error 153).
+
+To try it on one computer:
+
+1. Open a terminal in the folder with `index.html`.
+2. Run `python3 -m http.server 8000`
+3. Open `http://localhost:8000` in Chrome or Edge.
+
+What plays where:
+
+- **Tested so far:** a Chromium browser (the engine of Chrome) on a Mac, with the keyboard and the YouTube player, at desktop and phone width. On an iPad, one song played to the end with a Roland TD-07 kit over Bluetooth MIDI, in the app named below, on our own copy of an earlier version (28 November 2026).
+- **Electronic drum kit:** the game reads a kit through Web MIDI, which Chrome and Edge have. We have tested one kit only: a Roland TD-07. Other kits that send standard MIDI drum notes should work, but we have not tried them. The first time, the browser asks to allow MIDI. Say yes.
+- **iPad:** Safari on an iPad cannot read a drum kit. In our one test, the free app "MIDIWeb Browser" could, with the kit over Bluetooth MIDI. Other apps and iPad models are untested. With Bluetooth sound, run the delay check on your own device: in our test the sound arrived about 200 ms late, and your number may differ.
+- **Everywhere:** keys 1 to 0 are the ten pads. You can also tap the pads on the screen. The microphone works too, but it hears THAT you hit, not WHICH pad.
+
+Safari on a Mac cannot read a drum kit. Use Chrome there.
+
+If something does not work on your device, open an issue and name the device, the browser and the kit.
+
+## If a video does not play
+
+- The video stops at the start and says "Tap ▶ on the video to go on": tap the video once more.
+- The game says "The video could not play (error ...)": reload the page.
+- The game says "YouTube will not play this video inside other pages (error 150)": in our test, two exam videos played when the game was opened from `localhost` but not from `127.0.0.1`. Try `localhost` or an `https://` address. Error 150 can also mean the video's owner turned off playing in other pages; then a new address will not help.
+- The song card is missing or will not start: the video may have been removed or blocked. That song cannot play until it is back.
+
+## How the delay check works
+
+Bluetooth and speakers delay sound. The picture on the screen is not delayed. So the music can arrive later than the falling notes.
+
+Do the check once on each device. Open Sound Check on the home screen, then go to the delay step.
+
+1. Part 1, Watch: you hit when each note reaches the line. The game estimates how late your hits arrive.
+2. Part 2, Listen: you hit on each click you hear. The game estimates how late the sound arrives.
+3. Tap "Use these delays". The game moves the notes and the judge by those numbers.
+
+The numbers include your own reaction, not only the device. They are an estimate. Do the check again when you change the kit, the speakers or the headphones.
+
+## Privacy
+
+What the game itself does:
+
+- No accounts. No analytics. No ads. The game uploads nothing.
+- Your settings and your scores stay in your browser on your device.
+- If you allow the microphone, the game uses it only to hear when you hit, in memory. It records nothing and sends nothing.
+
+What other services see:
+
+- When a song plays, your browser loads YouTube's player from `youtube-nocookie.com`. YouTube (Google) then receives your IP address and device data. It may store data in your browser and may show ads in the player. Google's Privacy Policy (https://policies.google.com/privacy) and YouTube's Terms of Service (https://www.youtube.com/t/terms) apply.
+- The website that hosts the game also receives your IP address when you open the page.
+
+If you host this game for children: YouTube's embedding help says a child-oriented site that embeds YouTube must self-designate as child-directed, even with `youtube-nocookie.com` (Google's tool: https://support.google.com/policies/answer/9664901). Each copy of the game is the responsibility of the person who hosts it.
+
+## What is not in it
+
+- No exam recordings. No audio or video files. All music comes from YouTube.
+- No exam book pages. No full notation of the books.
+
+## Song files
+
+The format that describes a song is in `docs/song-format.md`. In version 1.0 the 22 songs are built in. Loading your own song file comes in version 2.0.
+
+## Licence
+
+Copyright 2026 Agent Tong. The code: Apache-2.0. See `LICENSE`. The charts: see "Charts and rights" above.
