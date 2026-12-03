@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Keyboard: V also plays pad 5 (hi-hat pedal) and B also plays pad 6 (snare), so thumbs can reach them. All other keys are unchanged.
+
 ## 1.0.2
 
 README and pictures only. The game file `index.html` is the same as in 1.0.

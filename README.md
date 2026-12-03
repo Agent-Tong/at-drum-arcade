@@ -127,7 +127,7 @@ What plays where:
 - **Tested so far:** a Chromium browser (the engine of Chrome) on a Mac, with the keyboard and the YouTube player, at desktop and phone width. On an iPad, one song played to the end with a Roland TD-07 kit over Bluetooth MIDI, in the app named below, on our own copy of an earlier version (28 November 2026).
 - **Electronic drum kit:** the game reads a kit through Web MIDI, which Chrome and Edge have. We have tested one kit only: a Roland TD-07. Other kits that send standard MIDI drum notes should work, but we have not tried them. The first time, the browser asks to allow MIDI. Say yes.
 - **iPad:** Safari on an iPad cannot read a drum kit. In our one test, the free app "MIDIWeb Browser" could, with the kit over Bluetooth MIDI. Other apps and iPad models are untested. With Bluetooth sound, run the delay check on your own device: in our test the sound arrived about 200 ms late, and your number may differ.
-- **Everywhere:** keys 1 to 0 are the ten pads. You can also tap the pads on the screen. The microphone works too, but it hears THAT you hit, not WHICH pad.
+- **Everywhere:** keys 1 to 0 are the ten pads. V also plays pad 5 and B also plays pad 6, so thumbs can reach them. You can also tap the pads on the screen. The microphone works too, but it hears THAT you hit, not WHICH pad.
 
 Safari on a Mac cannot read a drum kit. Use Chrome there.
 

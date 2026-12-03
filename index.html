@@ -1130,7 +1130,7 @@ body.arEmbed #ckIn_midi,body.arEmbed #ckIn_mic,body.arEmbed #ckPmidi,body.arEmbe
       <div class="ckRow"><label for="ckSens" class="muted">Sensitivity</label><input id="ckSens" type="range" min="1" max="10" value="5" style="flex:1;min-width:120px;"></div>
       <div id="ckMicMsg" class="muted"></div>
       <div class="tip">Tip: use headphones for the click, or the microphone hears the speaker.</div></div>
-    <div id="ckPkeys" class="muted" style="margin-top:10px;display:none;">Keys 1-0 = the 10 pads &middot; Space = Kick &middot; F or J = Snare &middot; D or K = Hi-hat &middot; S or L = Crash &middot; or tap a tile below.</div>
+    <div id="ckPkeys" class="muted" style="margin-top:10px;display:none;">Keys 1-0 = the 10 pads &middot; Space = Kick &middot; F, J or B = Snare &middot; V = Hi-hat pedal &middot; D or K = Hi-hat &middot; S or L = Crash &middot; or tap a tile below.</div>
   </div>
   <div class="panel"><div class="ckH">2 &middot; Pad check</div>
     <div id="ckTiles" class="ckTiles"></div>
@@ -1628,7 +1628,7 @@ const ART = (function () {
   let fxLane = 0;
   const fx = { sparks: [], pops: [], shakeUntil: 0, last: 0 };
   const settings = { unlockAll: false, shake: true, backOn: true, backVol: 60, micSens: 5, kv: false, speed: 100, clickAll: false };
-  const EXTRA_KEYS = { ' ': 9, 'f': 5, 'j': 5, 'd': 2, 'k': 2, 's': 0, 'l': 0 };
+  const EXTRA_KEYS = { ' ': 9, 'f': 5, 'j': 5, 'd': 2, 'k': 2, 's': 0, 'l': 0, 'v': 4, 'b': 5 };
   function multFor(s) { return s >= 50 ? 4 : s >= 25 ? 3 : s >= 10 ? 2 : 1; }
 
   const padsBar = document.getElementById('padsBar');
@@ -3766,7 +3766,7 @@ const ART = (function () {
     if (!navigator.requestMIDIAccess) { setMidiMsg(noMidiText()); try { $('btnMidiReady').disabled = true; } catch (e) {   } }
     $('micPanel').style.display = inputSrc === 'mic' ? 'block' : 'none';
     $('keysPanel').style.display = inputSrc === 'keys' ? 'block' : 'none';
-    $('keyMapText').textContent = 'Space = Kick · F or J = Snare · D or K = Hi-hat · S or L = Crash · keys 1-0 = every lane · or tap the pads on screen.';
+    $('keyMapText').textContent = 'Space = Kick · F, J or B = Snare · V = Hi-hat pedal · D or K = Hi-hat · S or L = Crash · keys 1-0 = every lane · or tap the pads on screen.';
     $('backRow').style.display = b.music ? 'flex' : 'none';
     $('clickRow').style.display = b.trip ? 'flex' : 'none'; $('btnClickMode').textContent = '\u23F1 Click: ' + (settings.clickAll ? 'all 12' : 'big beats');
     $('btnBackOn').textContent = '🎵 Music: ' + (settings.backOn ? 'ON' : 'OFF');
