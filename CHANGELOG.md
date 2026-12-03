@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1
+
+README and pictures only. The game file `index.html` is the same as in 1.0.
+
+- A play link: https://agent-tong.github.io/at-drum-arcade/
+- A 24-second teaser video (a download on the v1.0.1 release page) and a short preview picture (`media/`).
+- Seven screenshots (`media/screens/`).
+- A roadmap.
+
 ## 1.0
 
 First public version.

@@ -6,6 +6,29 @@ A drum practice game for children. Notes fall down the screen. Your child hits t
 
 Version 1.0. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
 
+## Play now
+
+Free, in your browser, no account: **https://agent-tong.github.io/at-drum-arcade/**
+
+[![AT Drum Arcade teaser, 24 seconds](media/teaser-preview.gif)](https://github.com/Agent-Tong/at-drum-arcade/releases/download/v1.0.1/at-drum-arcade-teaser-16x9.mp4)
+
+▶ [Watch or download the 24-second teaser (MP4, 8 MB)](https://github.com/Agent-Tong/at-drum-arcade/releases/download/v1.0.1/at-drum-arcade-teaser-16x9.mp4)
+
+## Screenshots
+
+In these pictures the video panel shows a grey card. In the game, the song's YouTube video plays there.
+
+| | |
+|---|---|
+| ![Home screen with the logo sign](media/screens/01_home.png) | ![Song shelf from Grade 1 to Grade 3](media/screens/02_song_shelf.png) |
+| **Home.** Your level, stars and daily streak. | **Song shelf.** Pick a grade, then a song. |
+| ![A song in play: falling notes, a PERFECT hit, a combo of 23](media/screens/03_play.png) | ![Results: stage clear, S medal, three stars, what to practise](media/screens/04_results.png) |
+| **Play.** Hit each note when it reaches the line. | **Results.** Medal, stars and one or two tips. |
+| ![Sound Check: test the ten pads](media/screens/05_sound_check.png) | ![Get Ready with Loop on and slow speed 75 %](media/screens/06_loop.png) |
+| **Sound Check.** Test the pads, the mic or the kit. | **Loop and speed.** Repeat a part, slower or faster. |
+
+<img src="media/screens/07_phone.png" alt="The game at phone width" width="270">
+
 ## What is in it
 
 - 22 songs from graded drum exam books (Grade 1 to Grade 3), each cut into short stages. Every song plays with its video on screen.
@@ -72,6 +95,8 @@ To report a mistake, open an issue on this repository. Name the song, the bar an
 
 ## How to start
 
+The easiest way: open https://agent-tong.github.io/at-drum-arcade/ (GitHub Pages).
+
 The game is one file: `index.html`. The YouTube player does not work when the file is opened from a folder. Put the file on a web address over HTTPS, for example GitHub Pages.
 
 The page must send a normal Referer header. Do not add a "no-referrer" policy: YouTube then refuses to play (error 153).
@@ -123,7 +148,7 @@ What the game itself does:
 What other services see:
 
 - When a song plays, your browser loads YouTube's player from `youtube-nocookie.com`. YouTube (Google) then receives your IP address and device data. It may store data in your browser and may show ads in the player. Google's Privacy Policy (https://policies.google.com/privacy) and YouTube's Terms of Service (https://www.youtube.com/t/terms) apply.
-- The website that hosts the game also receives your IP address when you open the page.
+- The website that hosts the game also receives your IP address when you open the page. For the play link above, that is GitHub Pages (GitHub).
 
 If you host this game for children: YouTube's embedding help says a child-oriented site that embeds YouTube must self-designate as child-directed, even with `youtube-nocookie.com` (Google's tool: https://support.google.com/policies/answer/9664901). Each copy of the game is the responsibility of the person who hosts it.
 
@@ -135,6 +160,15 @@ If you host this game for children: YouTube's embedding help says a child-orient
 ## Song files
 
 The format that describes a song is in `docs/song-format.md`. In version 1.0 the 22 songs are built in. Loading your own song file comes in version 2.0.
+
+## Roadmap
+
+A plan, not a promise. There are no fixed dates.
+
+- Now, version 1.0: 22 songs from Grade 1 to Grade 3, short stages and a final stage, stars, medals, a daily streak, tips after each play, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
+- Next, version 1.1: more songs, from older graded books.
+- Later: test more drum kits and more devices (iPad, phones, Safari).
+- Version 2.0: load your own song file.
 
 ## Licence
 
