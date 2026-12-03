@@ -2,7 +2,7 @@
 
 By Agent Tong.
 
-A drum practice game for children. Notes fall down the screen. Your child hits them in time, on a drum kit, a microphone, the computer keyboard or the touch pads.
+**Turn drum practice into a game.** Kids play graded exam songs on a real electronic drum kit. Every hit is scored, every song earns stars, and the game says what to practise next. No kit? Tap the screen, use the keyboard or a microphone.
 
 Version 1.0. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
 
@@ -13,6 +13,21 @@ Free, in your browser, no account: **https://agent-tong.github.io/at-drum-arcade
 [![AT Drum Arcade teaser, 24 seconds](media/teaser-preview.gif)](https://github.com/Agent-Tong/at-drum-arcade/releases/download/v1.0.1/at-drum-arcade-teaser-16x9.mp4)
 
 ▶ [Watch or download the 24-second teaser (MP4, 8 MB)](https://github.com/Agent-Tong/at-drum-arcade/releases/download/v1.0.1/at-drum-arcade-teaser-16x9.mp4)
+
+## How it works
+
+![How it works: 1 connect your drum kit, 2 pick a song, 3 play along, 4 get stars and tips](media/how-it-works.png)
+
+1. **Connect your drum kit.** An electronic kit connects by MIDI. No kit? Tap the pads on the screen, type on the keyboard or use a microphone.
+2. **Pick a song.** Graded exam songs, cut into short stages.
+3. **Play along.** Notes fall down the screen. Hit each one when it reaches the line.
+4. **Get stars and tips.** A medal, up to three stars, and one or two tips on what to practise next.
+
+## On a real drum kit
+
+![The game on a tablet on the music stand of an electronic drum kit](media/real-drum-kit.png)
+
+This is not only a screen game. Your child plays a real electronic kit, and the game scores every hit. We have tested one kit, a Roland TD-07, over MIDI. See "What plays where" under "How to start" for each device.
 
 ## Screenshots
 

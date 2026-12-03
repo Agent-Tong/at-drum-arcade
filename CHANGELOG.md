@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2
+
+README and pictures only. The game file `index.html` is the same as in 1.0.
+
+- A new opening line: turn drum practice into a game.
+- A "How it works" picture with four steps (`media/how-it-works.png`).
+- An "On a real drum kit" picture: the game on a tablet on an electronic drum kit (`media/real-drum-kit.png`).
+
 ## 1.0.1
 
 README and pictures only. The game file `index.html` is the same as in 1.0.
