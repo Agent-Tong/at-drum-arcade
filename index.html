@@ -3116,7 +3116,7 @@ const ART = (function () {
     rtLoadYtApi(() => {
       try {
         RT.ytCued = rtVid();
-        RT.yt = new window.YT.Player('ytHolder', { width: '100%', height: '100%', host: 'https://www.youtube-nocookie.com',   videoId: rtVid(),
+        RT.yt = new window.YT.Player('ytHolder', { width: '100%', height: '100%', host: 'https://www.youtube.com',   videoId: rtVid(),
           playerVars: { playsinline: 1, controls: 1, rel: 0, modestbranding: 1 },
           events: { onReady: rtYtReady, onStateChange: rtYtState, onError: rtYtErr } });
       } catch (e) { RT.ytMaking = false; rtSay('rtLinkMsg', 'Could not start the YouTube player.'); }
@@ -3131,7 +3131,7 @@ const ART = (function () {
   function rtYtState(e) { RT.lastPoll = -1e9; RT.ytState = e ? e.data : -1; if (e && (e.data === 1 || e.data === 5)) RT.ytErr = false; }
   function rtYtErr(e) {
     const c = e ? e.data : 0;
-    const t = (c === 101 || c === 150) ? 'YouTube will not play this video inside other pages (error ' + c + '). Try again later.'
+    const t = (c === 101 || c === 150) ? 'YouTube wants to check this browser (error ' + c + '). Sign in to YouTube in this browser (a free account is enough), then reload this page. A VPN can also cause this.'
       : 'The video could not play (error ' + c + '). Check the link and the internet.';
     RT.ytErr = true; rtSay('rtLinkMsg', t); rtSay('ytMsg', t); if (RT.on) { bannerText = 'VIDEO ERROR'; bannerColor = '#ef4444'; bannerSub = t.slice(0, 60); }
   }

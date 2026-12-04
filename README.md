@@ -137,7 +137,7 @@ If something does not work on your device, open an issue and name the device, th
 
 - The video stops at the start and says "Tap ▶ on the video to go on": tap the video once more.
 - The game says "The video could not play (error ...)": reload the page.
-- The game says "YouTube will not play this video inside other pages (error 150)": in our test, two exam videos played when the game was opened from `localhost` but not from `127.0.0.1`. Try `localhost` or an `https://` address. Error 150 can also mean the video's owner turned off playing in other pages; then a new address will not help.
+- The game says "YouTube wants to check this browser (error 150)": sign in to YouTube in this browser (a free account is enough), then reload the page. Turn off any VPN. In our test, videos played from `localhost` but not from `127.0.0.1`, so try `localhost` or an `https://` address. Error 150 can also mean the video's owner turned off playing in other pages; then nothing on your side will help.
 - The song card is missing or will not start: the video may have been removed or blocked. That song cannot play until it is back.
 
 ## How the delay check works
@@ -162,7 +162,7 @@ What the game itself does:
 
 What other services see:
 
-- When a song plays, your browser loads YouTube's player from `youtube-nocookie.com`. YouTube (Google) then receives your IP address and device data. It may store data in your browser and may show ads in the player. Google's Privacy Policy (https://policies.google.com/privacy) and YouTube's Terms of Service (https://www.youtube.com/t/terms) apply.
+- When a song plays, your browser loads YouTube's normal player from `youtube.com`. If you are signed in to YouTube in this browser, the player uses that sign-in. YouTube (Google) then receives your IP address and device data. It may store data in your browser and may show ads in the player. Google's Privacy Policy (https://policies.google.com/privacy) and YouTube's Terms of Service (https://www.youtube.com/t/terms) apply.
 - The website that hosts the game also receives your IP address when you open the page. For the play link above, that is GitHub Pages (GitHub).
 
 If you host this game for children: YouTube's embedding help says a child-oriented site that embeds YouTube must self-designate as child-directed, even with `youtube-nocookie.com` (Google's tool: https://support.google.com/policies/answer/9664901). Each copy of the game is the responsibility of the person who hosts it.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Songs now play in YouTube's normal player. If YouTube asks "Sign in to confirm you're not a bot", sign in to YouTube in the same browser (a free account is enough) and reload the page. Before, the privacy player could not use your sign-in, so signing in did not help.
+
 ## 1.0.3
 
 - Keyboard: V also plays pad 5 (hi-hat pedal) and B also plays pad 6 (snare), so thumbs can reach them. All other keys are unchanged.
