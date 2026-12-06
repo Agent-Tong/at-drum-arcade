@@ -4,7 +4,7 @@ By Agent Tong.
 
 **Turn drum practice into a game.** Kids play graded exam songs on a real electronic drum kit. Every hit is scored, every song earns stars, and the game says what to practise next. No kit? Tap the screen, use the keyboard or a microphone.
 
-Version 1.0. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
+Version 1.1. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
 
 ## Play now
 
@@ -46,7 +46,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## What is in it
 
-- 22 songs from graded drum exam books (Grade 1 to Grade 3), each cut into short stages. Every song plays with its video on screen.
+- 41 songs from graded drum exam books (Debut to Grade 5, and a shelf of older Rockschool books), each cut into short stages. Every song plays with its video on screen.
 - A "Final stage" for each song: the whole exam part, played once.
 - Falling notes with stars, medals and a daily streak.
 - Advice after each play: one or two short tips on what to fix next.
@@ -57,7 +57,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## The songs
 
-The game has 22 songs. 19 sit on grade shelves, Grade 1 to Grade 3 (Rockschool Drums 2024). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
+The game has 41 songs. 32 sit on grade shelves, Debut to Grade 5 (Rockschool Drums 2024, plus 7 Trinity Rock & Pop 2018 songs on the Grade 1 shelf). 6 sit on a "More practice" shelf from older Rockschool books (Grade 1 and Grade 2). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
 
 The songs follow graded exam books. The game uses the grade, the song name and the drum part as a practice aid.
 
@@ -67,7 +67,7 @@ The music plays from public YouTube videos, in YouTube's own player. No audio or
 
 How the charts were made:
 
-- The 19 shelf songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
+- The 38 shelf and older-book songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
 - Fallin', Headline Act and Feel Good Inc: each chart was read once. The timing was measured from the video's moving cursor. They have been played in family use since November 2026.
 
 Two readings of the same video can share the same mistake. A chart can be wrong. Where a bar is not sure, the game says so. Check the chart against your book.
@@ -76,12 +76,26 @@ The notation videos are:
 
 | grade | book | song | artist | notation video (YouTube id) | bars that are not sure |
 |---|---|---|---|---|---|
+| Debut | Rockschool Drums 2024 | Another Brick in the Wall Pt.2 | Pink Floyd | BP3mVR486Zc | none |
+| Debut | Rockschool Drums 2024 | Forget Me | Lewis Capaldi | aoIFASx4Uwo | none |
+| Debut | Rockschool Drums 2024 | Like a Stone | Audioslave | 6avRPc1Qa4A | none |
+| Debut | Rockschool Drums 2024 | Short Fuse | Rockschool Original | W1y-S_aozMM | 12, 16 |
 | 1 | Rockschool Drums 2024 | A Message to You Rudy | The Specials | SIYwZDzuM9Y | 26, 27 |
 | 1 | Rockschool Drums 2024 | Bad Habits | Ed Sheeran | qX1Uu29UBBo | none |
 | 1 | Rockschool Drums 2024 | Come As You Are | Nirvana | q54YiDcU8Uc | none |
 | 1 | Rockschool Drums 2024 | The Tracks of My Tears | Smokey Robinson & The Miracles | 0F_fhvfRJhQ | none |
 | 1 | Rockschool Drums 2024 | Wait a Minute! | WILLOW | BzYac0Qy_lg | none |
 | 1 | Rockschool Drums 2024 | Where Is My Mind? | Pixies | 0COPJq5qTW8 | 13 |
+| 1 | Trinity Rock & Pop 2018 | Another One Bites The Dust | Queen | aUz1uYueUCU | none |
+| 1 | Trinity Rock & Pop 2018 | Billie Jean | Michael Jackson | SxKeCN1jDws | none |
+| 1 | Trinity Rock & Pop 2018 | Fever | The Black Keys | Tlm50cUuTKg | none |
+| 1 | Trinity Rock & Pop 2018 | Float On | Modest Mouse | jqxftxcr3vo | none |
+| 1 | Trinity Rock & Pop 2018 | Mustang Sally | Wilson Pickett | pRFCpPTN4xw | none |
+| 1 | Trinity Rock & Pop 2018 | Seven Nation Army | The White Stripes | 4qhGo2t_w50 | none |
+| 1 | Trinity Rock & Pop 2018 | Uptown Funk | Mark Ronson ft. Bruno Mars | FeG0r0NazoE | none |
+| 2 | Trinity Rock & Pop 2018 | Fallin' | Alicia Keys | 3w9Xj3f4As8 | see the song page |
+| 2 | Rockschool Drums 2024 | Headline Act | Rockschool original | 3CDRv5_VfoM | see the song page |
+| 2 | Rockschool Drums 2024 | Feel Good Inc | Gorillaz | rTJSirLdW6I | see the song page |
 | 2 | Rockschool Drums 2024 | Elevator Shoes | Rockschool original | AIAtklDHldc | none |
 | 2 | Rockschool Drums 2024 | Flowers | Miley Cyrus | GCWbwGOUbPM | none |
 | 2 | Rockschool Drums 2024 | Go Your Own Way | Fleetwood Mac | C4e0CgaNWVY | 42, 43 |
@@ -95,9 +109,14 @@ The notation videos are:
 | 3 | Rockschool Drums 2024 | Heads Will Roll | Yeah Yeah Yeahs | 2ZmDVj-tRGA | 24 |
 | 3 | Rockschool Drums 2024 | Long Beach Skyline | Rockschool Originals | qzeN1zwdiSM | none |
 | 3 | Rockschool Drums 2024 | On Broadway | George Benson | 1EV-s8F-lGA | 13 |
-| 2 | Trinity Rock & Pop 2018 | Fallin' | Alicia Keys | 3w9Xj3f4As8 | see the song page |
-| 2 | Rockschool Drums 2024 | Headline Act | Rockschool original | 3CDRv5_VfoM | see the song page |
-| 2 | Rockschool Drums 2024 | Feel Good Inc | Gorillaz | rTJSirLdW6I | see the song page |
+| 4 | Rockschool Drums 2024 | Getting Started | Sam Fender | omlb6LjDi5E | 28, 30, 37, 44, 52, 55, 56 |
+| 5 | Rockschool Drums 2024 | 7th and 42nd | Rockschool Originals | ldM63GXsAYE | 13, 14, 15, 28, 47, 49, 50, 62 |
+| 1 | Rockschool Drums (older book) | Deep Trouble | Rockschool Original | -4_g83cvKG0 | none |
+| 1 | Rockschool Drums (older book) | I Want To Break Free | Queen | FZXCMO4tYrg | none |
+| 1 | Rockschool Drums (older book) | Kaiser Roll | Rockschool Original | 9QLuMjl1hcM | none |
+| 1 | Rockschool Drums (older book) | Yeah | Usher | J_IlHa_I4CM | none |
+| 2 | Rockschool Drums (older book) | For You | Rockschool Original | IieJOJr2hk8 | none |
+| 2 | Rockschool Drums (older book) | Maggie May | Rod Stewart | zvkFiNrQEvE | none |
 
 To report a mistake, open an issue on this repository. Name the song, the bar and the video time.
 
@@ -174,14 +193,14 @@ If you host this game for children: YouTube's embedding help says a child-orient
 
 ## Song files
 
-The format that describes a song is in `docs/song-format.md`. In version 1.0 the 22 songs are built in. Loading your own song file comes in version 2.0.
+The format that describes a song is in `docs/song-format.md`. In version 1.1 the 41 songs are built in. Loading your own song file comes in version 2.0.
 
 ## Roadmap
 
 A plan, not a promise. There are no fixed dates.
 
-- Now, version 1.0: 22 songs from Grade 1 to Grade 3, short stages and a final stage, stars, medals, a daily streak, tips after each play, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
-- Next, version 1.1: more songs, from older graded books.
+- Now, version 1.1: 41 songs from Debut to Grade 5 and a shelf of older Rockschool books, short stages and a final stage, stars, medals, a daily streak, tips after each play, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
+- Next: more songs, from more graded books.
 - Later: test more drum kits and more devices (iPad, phones, Safari).
 - Version 2.0: load your own song file.
 

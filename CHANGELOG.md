@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0
+
+- 19 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 41 songs (the 22 of version 1.0 plus these 19):
+  - Debut (4): Another Brick in the Wall Pt.2, Forget Me, Like a Stone, Short Fuse
+  - Grade 1, Trinity Rock & Pop 2018 (7): Another One Bites The Dust, Billie Jean, Fever, Float On, Mustang Sally, Seven Nation Army, Uptown Funk
+  - Grade 4 (1): Getting Started
+  - Grade 5 (1): 7th and 42nd
+  - More practice, older Rockschool books (6): Deep Trouble, I Want To Break Free, Kaiser Roll, Yeah, For You, Maggie May
+- A new shelf, "More practice — older Rockschool books", for the 6 songs from older Rockschool books (Grade 1 and Grade 2). It sits after the grade shelves.
+- The title on the stage top bar reads "AT DRUM ARCADE 1.1".
+
 ## 1.0.4
 
 - Songs now play in YouTube's normal player. If YouTube asks "Sign in to confirm you're not a bot", sign in to YouTube in the same browser (a free account is enough) and reload the page. Before, the privacy player could not use your sign-in, so signing in did not help.
