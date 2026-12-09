@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0
+
+- 19 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 60 songs (the 41 of version 1.1 plus these 19):
+  - Debut, Rockschool (5): Fate (H.E.R.), Fortunate Son (Creedence Clearwater Revival), Midnight Song (Rockschool Originals), Route 66 (Rockschool Originals), Sunny (Bobby Hebb)
+  - Debut, Trinity Rock & Pop 2018 (8): Do I Wanna Know? (Arctic Monkeys), Gold Lion (Yeah Yeah Yeahs), Hold On (Alabama Shakes), Hot Pants (James Brown), Island In The Sun (Weezer), Three Little Birds (Bob Marley & The Wailers), We Will Rock You (Queen), Yellow (Coldplay)
+  - Grade 2, Trinity Rock & Pop 2018 (5): Just Kissed My Baby (The Meters), Knock On Wood (Eddie Floyd), She Sells Sanctuary (The Cult), Song 2 (Blur), Under The Bridge (Red Hot Chili Peppers)
+  - Grade 4, Trinity Rock & Pop 2018 (1): Jump (Van Halen)
+- The Trinity Initial songs sit on the Debut shelf and show "Initial" on their card.
+- The title on the stage top bar reads "AT DRUM ARCADE 1.2".
+
 ## 1.1.0
 
 - 19 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 41 songs (the 22 of version 1.0 plus these 19):

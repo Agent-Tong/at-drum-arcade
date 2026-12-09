@@ -4,7 +4,7 @@ By Agent Tong.
 
 **Turn drum practice into a game.** Kids play graded exam songs on a real electronic drum kit. Every hit is scored, every song earns stars, and the game says what to practise next. No kit? Tap the screen, use the keyboard or a microphone.
 
-Version 1.1. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
+Version 1.2. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
 
 ## Play now
 
@@ -46,7 +46,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## What is in it
 
-- 41 songs from graded drum exam books (Debut to Grade 5, and a shelf of older Rockschool books), each cut into short stages. Every song plays with its video on screen.
+- 60 songs from graded drum exam books (Debut to Grade 5, and a shelf of older Rockschool books), each cut into short stages. Every song plays with its video on screen.
 - A "Final stage" for each song: the whole exam part, played once.
 - Falling notes with stars, medals and a daily streak.
 - Advice after each play: one or two short tips on what to fix next.
@@ -57,7 +57,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## The songs
 
-The game has 41 songs. 32 sit on grade shelves, Debut to Grade 5 (Rockschool Drums 2024, plus 7 Trinity Rock & Pop 2018 songs on the Grade 1 shelf). 6 sit on a "More practice" shelf from older Rockschool books (Grade 1 and Grade 2). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
+The game has 60 songs. 51 sit on grade shelves, Debut to Grade 5 (Rockschool Drums 2024, plus 21 Trinity Rock & Pop 2018 songs: 8 on the Debut shelf, 7 on the Grade 1 shelf, 5 on the Grade 2 shelf, 1 on the Grade 4 shelf; the Debut shelf holds the Trinity Initial songs). 6 sit on a "More practice" shelf from older Rockschool books (Grade 1 and Grade 2). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
 
 The songs follow graded exam books. The game uses the grade, the song name and the drum part as a practice aid.
 
@@ -67,7 +67,7 @@ The music plays from public YouTube videos, in YouTube's own player. No audio or
 
 How the charts were made:
 
-- The 38 shelf and older-book songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
+- The 57 shelf and older-book songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
 - Fallin', Headline Act and Feel Good Inc: each chart was read once. The timing was measured from the video's moving cursor. They have been played in family use since November 2026.
 
 Two readings of the same video can share the same mistake. A chart can be wrong. Where a bar is not sure, the game says so. Check the chart against your book.
@@ -77,9 +77,22 @@ The notation videos are:
 | grade | book | song | artist | notation video (YouTube id) | bars that are not sure |
 |---|---|---|---|---|---|
 | Debut | Rockschool Drums 2024 | Another Brick in the Wall Pt.2 | Pink Floyd | BP3mVR486Zc | none |
+| Debut | Rockschool Drums 2024 | Fate | H.E.R. | V29Gp-Fm8Mg | 2 |
 | Debut | Rockschool Drums 2024 | Forget Me | Lewis Capaldi | aoIFASx4Uwo | none |
+| Debut | Rockschool Drums 2024 | Fortunate Son | Creedence Clearwater Revival | L_v-9f7BX_A | none |
 | Debut | Rockschool Drums 2024 | Like a Stone | Audioslave | 6avRPc1Qa4A | none |
+| Debut | Rockschool Drums 2024 | Midnight Song | Rockschool Originals | 8K4hzgEVP2Y | none |
+| Debut | Rockschool Drums 2024 | Route 66 | Rockschool Originals | Jx35tJqqpCg | none |
 | Debut | Rockschool Drums 2024 | Short Fuse | Rockschool Original | W1y-S_aozMM | 12, 16 |
+| Debut | Rockschool Drums 2024 | Sunny | Bobby Hebb | gZ3rhQ7CMYQ | none |
+| Debut | Trinity Rock & Pop 2018 | Do I Wanna Know? | Arctic Monkeys | DkwGvhg6t2U | 8, 16, 20, 24, 32 |
+| Debut | Trinity Rock & Pop 2018 | Gold Lion | Yeah Yeah Yeahs | E2MZf01r6qk | none |
+| Debut | Trinity Rock & Pop 2018 | Hold On | Alabama Shakes | Lof25HH7jGM | none |
+| Debut | Trinity Rock & Pop 2018 | Hot Pants | James Brown | 2gWm9zLDeGs | none |
+| Debut | Trinity Rock & Pop 2018 | Island In The Sun | Weezer | Zj_A6_uFrjw | none |
+| Debut | Trinity Rock & Pop 2018 | Three Little Birds | Bob Marley & The Wailers | 5BnNKZSYMzQ | 55 |
+| Debut | Trinity Rock & Pop 2018 | We Will Rock You | Queen | YJ3ubbFI5yE | none |
+| Debut | Trinity Rock & Pop 2018 | Yellow | Coldplay | W_-iV25xZAA | none |
 | 1 | Rockschool Drums 2024 | A Message to You Rudy | The Specials | SIYwZDzuM9Y | 26, 27 |
 | 1 | Rockschool Drums 2024 | Bad Habits | Ed Sheeran | qX1Uu29UBBo | none |
 | 1 | Rockschool Drums 2024 | Come As You Are | Nirvana | q54YiDcU8Uc | none |
@@ -102,6 +115,11 @@ The notation videos are:
 | 2 | Rockschool Drums 2024 | Keep On Running | The Spencer Davis Group | aQTwauTxQdI | none |
 | 2 | Rockschool Drums 2024 | Kyoto | Phoebe Bridgers | 8TwZ6EkY_mA | 16 |
 | 2 | Rockschool Drums 2024 | Since U Been Gone | Kelly Clarkson | Rfy_ENGeKrw | none |
+| 2 | Trinity Rock & Pop 2018 | Just Kissed My Baby | The Meters | bcCgr-5RxoY | 40, 44, 48, 52, 57 |
+| 2 | Trinity Rock & Pop 2018 | Knock On Wood | Eddie Floyd | O9Zfv1_liIw | 4, 24, 49, 54 |
+| 2 | Trinity Rock & Pop 2018 | She Sells Sanctuary | The Cult | E7v8xn-8wfA | 1, 5, 9, 17, 25, 33, 41, 42, 49 |
+| 2 | Trinity Rock & Pop 2018 | Song 2 | Blur | LdDlUwR_8Xo | 31, 32, 33, 35, 37, 53, 54, 55, 57, 59, 61, 63, 65 |
+| 2 | Trinity Rock & Pop 2018 | Under The Bridge | Red Hot Chili Peppers | zABdplSRT34 | 11, 20, 24, 26, 28, 30, 32, 33 |
 | 3 | Rockschool Drums 2024 | Best of You | Foo Fighters | bvGHgxz_g7c | none |
 | 3 | Rockschool Drums 2024 | Bluish | Arlo Parks | m23PDn2RwQY | none |
 | 3 | Rockschool Drums 2024 | Camden Square | Rockschool Originals | snSlh-glokE | 20, 24, 48 |
@@ -110,6 +128,7 @@ The notation videos are:
 | 3 | Rockschool Drums 2024 | Long Beach Skyline | Rockschool Originals | qzeN1zwdiSM | none |
 | 3 | Rockschool Drums 2024 | On Broadway | George Benson | 1EV-s8F-lGA | 13 |
 | 4 | Rockschool Drums 2024 | Getting Started | Sam Fender | omlb6LjDi5E | 28, 30, 37, 44, 52, 55, 56 |
+| 4 | Trinity Rock & Pop 2018 | Jump | Van Halen | aiibCy-DwJ8 | 63 |
 | 5 | Rockschool Drums 2024 | 7th and 42nd | Rockschool Originals | ldM63GXsAYE | 13, 14, 15, 28, 47, 49, 50, 62 |
 | 1 | Rockschool Drums (older book) | Deep Trouble | Rockschool Original | -4_g83cvKG0 | none |
 | 1 | Rockschool Drums (older book) | I Want To Break Free | Queen | FZXCMO4tYrg | none |
@@ -193,13 +212,13 @@ If you host this game for children: YouTube's embedding help says a child-orient
 
 ## Song files
 
-The format that describes a song is in `docs/song-format.md`. In version 1.1 the 41 songs are built in. Loading your own song file comes in version 2.0.
+The format that describes a song is in `docs/song-format.md`. In version 1.2 the 60 songs are built in. Loading your own song file comes in version 2.0.
 
 ## Roadmap
 
 A plan, not a promise. There are no fixed dates.
 
-- Now, version 1.1: 41 songs from Debut to Grade 5 and a shelf of older Rockschool books, short stages and a final stage, stars, medals, a daily streak, tips after each play, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
+- Now, version 1.2: 60 songs from Debut to Grade 5 and a shelf of older Rockschool books, short stages and a final stage, stars, medals, a daily streak, tips after each play, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
 - Next: more songs, from more graded books.
 - Later: test more drum kits and more devices (iPad, phones, Safari).
 - Version 2.0: load your own song file.
