@@ -4,7 +4,7 @@ By Agent Tong.
 
 **Turn drum practice into a game.** Kids play graded exam songs on a real electronic drum kit. Every hit is scored, every song earns stars, and the game says what to practise next. No kit? Tap the screen, use the keyboard or a microphone.
 
-Version 1.3. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
+Version 1.4. The game's code is free and open source (Apache-2.0, see `LICENSE`). The drum charts are a different matter: read "Charts and rights" below.
 
 ## Play now
 
@@ -46,7 +46,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## What is in it
 
-- 71 songs from graded drum exam books (Debut to Grade 5, and a shelf of older Rockschool books), each cut into short stages. Every song plays with its video on screen.
+- 73 songs from graded drum exam books (Debut to Grade 7, and a shelf of older Rockschool books), each cut into short stages. Every song plays with its video on screen.
 - A "Final stage" for each song: the whole exam part, played once.
 - Falling notes with stars, medals and a daily streak.
 - Advice after each play: one or two short tips on what to fix next.
@@ -57,7 +57,7 @@ In these pictures the video panel shows a grey card. In the game, the song's You
 
 ## The songs
 
-The game has 71 songs. 62 sit on grade shelves, Debut to Grade 5 (Rockschool Drums 2024, plus 27 Trinity Rock & Pop 2018 songs: 8 on the Debut shelf, 7 on the Grade 1 shelf, 5 on the Grade 2 shelf, 5 on the Grade 3 shelf, 2 on the Grade 4 shelf; the Debut shelf holds the Trinity Initial songs). 6 sit on a "More practice" shelf from older Rockschool books (Grade 1 and Grade 2). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
+The game has 73 songs. 64 sit on grade shelves, Debut to Grade 7 (Rockschool Drums 2024, plus 29 Trinity Rock & Pop 2018 songs: 8 on the Debut shelf, 7 on the Grade 1 shelf, 5 on the Grade 2 shelf, 5 on the Grade 3 shelf, 2 on the Grade 4 shelf, 2 on the Grade 7 shelf; the Debut shelf holds the Trinity Initial songs). 6 sit on a "More practice" shelf from older Rockschool books (Grade 1 and Grade 2). 3 more are Grade 2 songs (Fallin', Headline Act, Feel Good Inc). Each song is cut into short stages and has a final stage. Every song plays with its video on screen.
 
 The songs follow graded exam books. The game uses the grade, the song name and the drum part as a practice aid.
 
@@ -67,7 +67,7 @@ The music plays from public YouTube videos, in YouTube's own player. No audio or
 
 How the charts were made:
 
-- The 68 shelf and older-book songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
+- The 70 shelf and older-book songs: each chart was read twice, by two separate readers, from the same notation video. Every bar where the two readings differed was settled from the picture. The timing was checked against the video's moving highlight.
 - Fallin', Headline Act and Feel Good Inc: each chart was read once. The timing was measured from the video's moving cursor. They have been played in family use since November 2026.
 
 Two readings of the same video can share the same mistake. A chart can be wrong. Where a bar is not sure, the game says so. Check the chart against your book.
@@ -141,6 +141,8 @@ The notation videos are:
 | 4 | Trinity Rock & Pop 2018 | Jump | Van Halen | aiibCy-DwJ8 | 63 |
 | 5 | Rockschool Drums 2024 | 7th and 42nd | Rockschool Originals | ldM63GXsAYE | 13, 14, 15, 28, 47, 49, 50, 62 |
 | 5 | Rockschool Drums 2024 | Flight Check | Rockschool Originals | wqUgHm1Ols4 | 1, 2, 3, 4, 12, 13, 14, 17, 18, 19, 29, 30, 33, 34, 45, 46 |
+| 7 | Trinity Rock & Pop 2018 | Rope | Foo Fighters | tpZ8uZpR82M | 17, 22, 23, 29, 34, 45, 68, 69, 74, 85, 90, 91, 92, 93, 94, 95, 96, 97, 98, 105, 106, 113, 114, 121, 129, 141 |
+| 7 | Trinity Rock & Pop 2018 | The Trooper | Iron Maiden | WlViCmI1z8E | 7, 8, 10, 26, 30, 36, 72, 136, 144, 160, 162, 164, 167, 168 |
 | 1 | Rockschool Drums (older book) | Deep Trouble | Rockschool Original | -4_g83cvKG0 | none |
 | 1 | Rockschool Drums (older book) | I Want To Break Free | Queen | FZXCMO4tYrg | none |
 | 1 | Rockschool Drums (older book) | Kaiser Roll | Rockschool Original | 9QLuMjl1hcM | none |
@@ -223,13 +225,13 @@ If you host this game for children: YouTube's embedding help says a child-orient
 
 ## Song files
 
-The format that describes a song is in `docs/song-format.md`. In version 1.3 the 71 songs are built in. Loading your own song file comes in version 2.0.
+The format that describes a song is in `docs/song-format.md`. In version 1.4 the 73 songs are built in. Loading your own song file comes in version 2.0.
 
 ## Roadmap
 
 A plan, not a promise. There are no fixed dates.
 
-- Now, version 1.3: 71 songs from Debut to Grade 5 and a shelf of older Rockschool books, short stages and a final stage, stars, medals, a daily streak, tips after each play, Search, Sort and Grade filter on the song list, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
+- Now, version 1.4: 73 songs from Debut to Grade 7 and a shelf of older Rockschool books, short stages and a final stage, stars, medals, a daily streak, tips after each play, Search, Sort and Grade filter on the song list, Sound Check, the delay check, Loop, slow and fast speed. Plays on GitHub Pages.
 - Next: more songs, from more graded books.
 - Later: test more drum kits and more devices (iPad, phones, Safari).
 - Version 2.0: load your own song file.

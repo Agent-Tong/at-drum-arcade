@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+- 2 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 73 songs (the 71 of version 1.3 plus these 2):
+  - Grade 7, Trinity Rock & Pop 2018 (2): Rope (Foo Fighters), The Trooper (Iron Maiden)
+- Rope bar 113: the second half of the bar is a fill you play yourself (no notes shown).
+- The Trooper: bars 97–103 follow the written notes; the book says to develop the part on the repeat.
+- The title on the stage top bar reads "AT DRUM ARCADE 1.4".
+
 ## 1.3.0
 
 - 11 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 71 songs (the 60 of version 1.2 plus these 11):
