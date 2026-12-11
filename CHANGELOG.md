@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.0
+
+- 11 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 71 songs (the 60 of version 1.2 plus these 11):
+  - Grade 3, Trinity Rock & Pop 2018 (5): Are You Gonna Go My Way (Lenny Kravitz), Dancing In The Moonlight (Toploader), London Calling (The Clash), Love Is The Drug (Roxy Music), Sweet Child O' Mine (Guns N' Roses)
+  - Grade 4, Rockschool (4): Conjunction (Rockschool Original), Promise (Rockschool Original), The Changingman (Paul Weller), Weak (Skunk Anansie)
+  - Grade 4, Trinity Rock & Pop 2018 (1): Come Together (The Beatles)
+  - Grade 5, Rockschool (1): Flight Check (Rockschool Originals)
+- Search, Sort and Grade filter on the song list. Type part of a song name or an artist to find a song, sort the list by grade, by name (A to Z) or by artist, or show only one grade.
+- Flight Check: one fill in bar 20 shows a single note where the book has two very fast notes.
+- The title on the stage top bar reads "AT DRUM ARCADE 1.3".
+
 ## 1.2.0
 
 - 19 new songs from graded drum exam books, each with its notation video on screen, cut into short stages with a final stage. The game now has 60 songs (the 41 of version 1.1 plus these 19):

@@ -1,6 +1,6 @@
 # Song file format: lt-drum-song/1
 
-This page shows how a song is described in a file. In version 1.2 the 60 songs are built into the game. Loading your own song file comes in version 2.0. The format is written down here so that families can see how it works.
+This page shows how a song is described in a file. In version 1.3 the 71 songs are built into the game. Loading your own song file comes in version 2.0. The format is written down here so that families can see how it works.
 
 One song is one JSON file.
 
